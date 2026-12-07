@@ -13,7 +13,10 @@
 </div>
 
 <!-- Replace the link below with your screenshot (drag the image into a GitHub issue/comment to get the URL) -->
-<img width="1919" height="1079" alt="INPIXEL screenshot" src="https://github.com/user-attachments/assets/YOUR-IMAGE-ID" />
+
+<img width="1115" height="628" alt="image" src="https://github.com/user-attachments/assets/19ac38e6-933f-4cd2-a944-bd568643fba0" />
+<img width="16" height="16" alt="emoji" src="https://github.com/user-attachments/assets/b554745e-3ef1-434a-92a0-908fd2d5131b" />
+
 
 ---
 
