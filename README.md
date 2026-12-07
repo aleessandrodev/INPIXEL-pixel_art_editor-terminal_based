@@ -15,7 +15,11 @@
 <!-- Replace the link below with your screenshot (drag the image into a GitHub issue/comment to get the URL) -->
 
 <img width="1115" height="628" alt="image" src="https://github.com/user-attachments/assets/19ac38e6-933f-4cd2-a944-bd568643fba0" />
-<img width="256" height="256" alt="disegno_256" src="https://github.com/user-attachments/assets/2d8b984c-1269-4896-8eed-504aa2b79011" />
+
+<div align="center">
+  
+  <img width="256" height="256" alt="disegno_256" src="https://github.com/user-attachments/assets/2d8b984c-1269-4896-8eed-504aa2b79011" />
+</div>
 
 
 
